@@ -2,7 +2,7 @@ Once you have set up the bot, you need to tell it which server(s)/guild(s) you w
 
 https://discordapp.com/oauth2/authorize?&client_id=XXXXXXXscope=bot
 
-Replace the XXXXXXX with the client id of your bot (found on the [Discord developer page](https://discordapp.com/developers/applications/me) and will be a series of numbers.
+**NOTE:** Replace the XXXXXXX with the client id of your bot (found on the [Discord developer page](https://discordapp.com/developers/applications/me) and will be a series of numbers.
 
 From there, you should be shown a list of servers/guilds you have server management permissions to (those are the servers you can add a bot manually). Pick the one(s) you want to add your bot to and Authorize it.
 
