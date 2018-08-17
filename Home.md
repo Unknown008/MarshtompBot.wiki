@@ -1,0 +1,1 @@
+Welcome to the wiki of MarshtompBot.tcl. I'm not too good with describing how things should be in a wiki, so I'll get straight to the point.
